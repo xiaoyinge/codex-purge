@@ -1,0 +1,17 @@
+{
+  "name": "purge-marketplace",
+  "plugins": [
+    {
+      "name": "codex-purge",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-purge"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

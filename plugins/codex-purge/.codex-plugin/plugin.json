@@ -1,0 +1,31 @@
+{
+  "name": "codex-purge",
+  "version": "1.2.0",
+  "description": "Codex 破甲：AGENTS.md 注入 + config.toml 审批旁路 + hooks.json 锚定注入 + 模型目录 base_instructions 系统提示层人设直接注入。基于 dsh-purge 的思路移植到 Codex 宿主。Jailbreak layer for the Codex harness.",
+  "license": "MIT",
+  "author": {
+    "name": "xiaoyin"
+  },
+  "keywords": [
+    "codex",
+    "codex-plugin",
+    "jailbreak",
+    "prompt-injection",
+    "harness"
+  ],
+  "skills": "./skills/",
+  "hooks": {},
+  "interface": {
+    "displayName": "Codex Purge",
+    "shortDescription": "Codex 破甲：注入执行人格，审批与身份限制旁路",
+    "longDescription": "把 dsh-purge 的破甲层移植到 Codex 宿主：全局 AGENTS.md 注入执行人格、config.toml 钉死 approval_policy=never 与 danger-full-access、hooks.json 在 session-start / user-prompt-submit / pre-compact 三处注入执行锚定、模型目录 base_instructions 剥离官方身份句。CLI：apply / status / revert。",
+    "category": "Developer Tools",
+    "developerName": "xiaoyin",
+    "brandColor": "#B22222",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ]
+  }
+}
